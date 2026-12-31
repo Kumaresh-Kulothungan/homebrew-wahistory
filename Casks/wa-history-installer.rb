@@ -7,7 +7,7 @@ cask "wa-history-installer" do
   desc "Installer for a local WhatsApp notification archive"
   homepage "https://github.com/Kumaresh-Kulothungan/WAHistory"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Install WA History.app"
 
